@@ -20,7 +20,7 @@ Leadshine M542
 ![motor](https://raw.githubusercontent.com/m112521/LDM-nozzles/main/docs/imgs/dynamic_flatnose/motor_driver.jpg)
 ![motor](https://raw.githubusercontent.com/m112521/LDM-nozzles/main/docs/imgs/dynamic_flatnose/driver_settings.jpg)
 
-Current/Pulse settings:
+Current/Pulse settings (CurrentPeak=3.31A, RMS=2.36, Pulse/rev=8000):
 - SW8: off
 - SW7: off
 - SW6: on

@@ -1,7 +1,9 @@
 ##Dynamic Noozle
 
 **Motor**: 
+
 ![motor](https://raw.githubusercontent.com/m112521/LDM-nozzles/main/docs/imgs/dynamic_flatnose/stepper_motor.jpg)
+
 Sumtor 28HS2806A4X 5.18:1
 - Угол поворота на шаг: 1.8 градусов
 - Допустимый ток: 0.6А
@@ -14,8 +16,11 @@ Sumtor 28HS2806A4X 5.18:1
 
 **Motor Driver**: 
 Leadshine M542
+
 ![motor](https://raw.githubusercontent.com/m112521/LDM-nozzles/main/docs/imgs/dynamic_flatnose/motor_driver.jpg)
 ![motor](https://raw.githubusercontent.com/m112521/LDM-nozzles/main/docs/imgs/dynamic_flatnose/driver_settings.jpg)
+
+Current/Pulse settings:
 - SW8: off
 - SW7: off
 - SW6: on

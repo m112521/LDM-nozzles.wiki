@@ -15,7 +15,9 @@ Sumtor 28HS2806A4X 5.18:1
 - Вес: 105g
 
 **Motor Driver**: 
+
 [Leadshine M542](http://www.leadshine.com/uploadfile/down/m542d.pdf)
+
 ![motor](https://raw.githubusercontent.com/m112521/LDM-nozzles/main/docs/imgs/dynamic_flatnose/motor_driver.jpg)
 ![motor](https://raw.githubusercontent.com/m112521/LDM-nozzles/main/docs/imgs/dynamic_flatnose/driver_settings.jpg)
 

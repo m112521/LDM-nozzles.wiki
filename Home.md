@@ -12,7 +12,7 @@ Sumtor 28HS2806A4X 5.18:1
 - Вес: 105g
 
 
-**Pulley **(from Grasshopper generator):
+**Pulley** (from Grasshopper generator):
 - Tooth count: 23
 - Radius: 6mm
 - Radius 1: 3mm

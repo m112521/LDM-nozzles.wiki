@@ -2,7 +2,7 @@
 
 **Motor**: 
 
-![motor](https://raw.githubusercontent.com/m112521/LDM-nozzles/main/docs/imgs/dynamic_flatnose/stepper_motor.jpg)
+![motor](https://raw.githubusercontent.com/m112521/LDM-nozzles/nozzles-lg/docs/imgs/dynamic_flatnose/stepper_motor.jpg)
 
 Sumtor 28HS2806A4X 5.18:1
 - Угол поворота на шаг: 1.8 градусов
@@ -18,8 +18,8 @@ Sumtor 28HS2806A4X 5.18:1
 
 [Leadshine M542](http://www.leadshine.com/uploadfile/down/m542d.pdf)
 
-![motor](https://raw.githubusercontent.com/m112521/LDM-nozzles/main/docs/imgs/dynamic_flatnose/motor_driver.jpg)
-![motor](https://raw.githubusercontent.com/m112521/LDM-nozzles/main/docs/imgs/dynamic_flatnose/driver_settings.jpg)
+![motor](https://raw.githubusercontent.com/m112521/LDM-nozzles/nozzles-lg/docs/imgs/dynamic_flatnose/motor_driver.jpg)
+![motor](https://raw.githubusercontent.com/m112521/LDM-nozzles/nozzles-lg/docs/imgs/dynamic_flatnose/driver_settings.jpg)
 
 Current/Pulse settings (CurrentPeak=3.31A, RMS=2.36, Pulse/rev=8000 or Microstep=40):
 - SW8: off

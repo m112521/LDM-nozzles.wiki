@@ -1,5 +1,3 @@
-## Dynamic Noozle
-
 **Motor**: 
 
 ![motor](https://raw.githubusercontent.com/m112521/LDM-nozzles/nozzles-lg/docs/imgs/dynamic_flatnose/driver_settings.jpg)

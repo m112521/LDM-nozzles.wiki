@@ -1,1 +1,4 @@
-It 
+Calculate relative differences between current and previous angles.
+Multiply by 0.025 to get E-value.
+
+![gh-definition](https://raw.githubusercontent.com/m112521/LDM-nozzles/nozzles-lg/docs/imgs/dynamic_flatnose/gh-definition.png)

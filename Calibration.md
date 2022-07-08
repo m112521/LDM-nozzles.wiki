@@ -3,6 +3,6 @@ Empirically evaluated translation between extrusion length (E) and motor rotatio
 **E ~= 0.025mm/degree**
 
 
-Rotation in opposite direction is possible by use of minus sign (default direction of the motor dependt on wiring).
+Rotation in opposite direction is possible by use of minus sign (default direction of the motor depends on wiring).
 
 

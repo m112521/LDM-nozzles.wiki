@@ -1,5 +1,5 @@
 **Motor**: 
-![stepper-motor](https://raw.githubusercontent.com/m112521/LDM-nozzles/nozzles-lg/docs/imgs/dynamic_flatnose/stepper-motor.jpg)
+![stepper-motor](https://raw.githubusercontent.com/m112521/LDM-nozzles/nozzles-lg/docs/imgs/dynamic_flatnose/stepper_motor.jpg)
 Sumtor 28HS2806A4X 5.18:1
 - Угол поворота на шаг: 1.8 градусов
 - Допустимый ток: 0.6А

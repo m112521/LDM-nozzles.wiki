@@ -1,14 +1,14 @@
 3D model v0.1:
 
-[3d assembled model](https://raw.githubusercontent.com/m112521/LDM-nozzles/nozzles-lg/docs/imgs/dynamic_flatnose/extruder_3d_model.png | width=80)
+[3d assembled model](https://raw.githubusercontent.com/m112521/LDM-nozzles/nozzles-lg/docs/imgs/dynamic_flatnose/extruder_3d_model.png)
 
 Assembled extruder v0.1:
 
-[Assembled extruder](https://raw.githubusercontent.com/m112521/LDM-nozzles/nozzles-lg/docs/imgs/dynamic_flatnose/partial_extruder.jpg| width=80)
+[Assembled extruder](https://raw.githubusercontent.com/m112521/LDM-nozzles/nozzles-lg/docs/imgs/dynamic_flatnose/partial_extruder.jpg)
 
 Result (carving clay instead of extruding):
 
-[Result of carving](https://raw.githubusercontent.com/m112521/LDM-nozzles/nozzles-lg/docs/imgs/dynamic_flatnose/result.jpg| width=80)
+[Result of carving](https://raw.githubusercontent.com/m112521/LDM-nozzles/nozzles-lg/docs/imgs/dynamic_flatnose/result.jpg)
 
 
 

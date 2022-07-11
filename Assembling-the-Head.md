@@ -12,4 +12,4 @@ Result (carving clay instead of extruding):
 
 
 
-It turned out that this design has a drawback: as soon as clay floods the inner part of the nozzle, it will get stuck, while the engine could not turn
+It turned out that this design has a major drawback: as soon as clay floods the inner part of the nozzle, it will get stuck, while the engine could not turn.

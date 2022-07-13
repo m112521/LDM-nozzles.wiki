@@ -12,4 +12,9 @@ Result (carving clay instead of extruding):
 
 
 
-It turned out that this design has a major drawback: as soon as clay floods the inner part of the nozzle, it will get stuck, while the engine could not turn.
+It turned out that this design has a major drawback: as soon as clay floods the inner part of the nozzle, it will get stuck, while the engine could not turn. To try:
+1. Use bearings.
+2. Larger R of on-nozzle pulley to increase  torque. 
+3. Lowering viscosity. 
+4. Decreasing inner surface roughness.
+5. Geometry: lowering center of rotation closer to exit. 

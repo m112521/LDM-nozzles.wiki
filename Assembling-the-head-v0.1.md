@@ -6,14 +6,20 @@ Assembled extruder v0.1:
 
 ![Assembled extruder](https://raw.githubusercontent.com/m112521/LDM-nozzles/main/docs/imgs/dynamic_flatnose/v0.1/partial_extruder.jpg)
 
-Result (carving clay instead of extruding):
+
+Carving clay (testing before extrusion):
+
+![Carving](https://raw.githubusercontent.com/m112521/LDM-nozzles/main/docs/imgs/dynamic_flatnose/v0.1/inf_carving_v01.gif)
+
+
+Resulting path (carving clay instead of extruding):
 
 ![Result of carving](https://raw.githubusercontent.com/m112521/LDM-nozzles/main/docs/imgs/dynamic_flatnose/v0.1/result.jpg)
 
 
 Extrusion:
-![Extrusion](https://raw.githubusercontent.com/m112521/LDM-nozzles/main/docs/imgs/dynamic_flatnose/v0.1/extrusion_v01.gif)
 
+![Extrusion](https://raw.githubusercontent.com/m112521/LDM-nozzles/main/docs/imgs/dynamic_flatnose/v0.1/extrusion_v01.gif)
 
 
 
